@@ -72,15 +72,15 @@ const html = `<!doctype html>
   .num:last-child { border-bottom: 0; }
   .num .v { font: 900 58px/1 'Arial Black', Arial, sans-serif; color: #b3261e; letter-spacing: -.02em; }
   .num:nth-child(2) .v, .num:nth-child(3) .v { color: #16130f; }
-  .num .l { font: 700 12px/1.25 Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; color: #4a4238; margin-top: 3px; }
+  .num .l { font: 700 11.5px/1.25 Arial, sans-serif; text-transform: uppercase; letter-spacing: .03em; color: #4a4238; margin-top: 3px; white-space: nowrap; }
 
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; height: 500px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; height: 518px; }
   .cell { padding: 13px 16px 10px; border-right: 1px solid #16130f; border-bottom: 1px solid #16130f; display: flex; flex-direction: column; }
   .cell:nth-child(3n) { border-right: 0; }
   .cell:nth-child(n+4) { border-bottom: 0; }
   .cell:nth-child(3n+1) { padding-left: 0; }
   .cell h3 { text-wrap: balance; font: 700 26px/1.08 'Times New Roman', Georgia, serif; margin: 8px 0 7px; }
-  .cell p { font-size: 16px; line-height: 1.38; color: #2b261f; flex: 1; }
+  .cell p { text-wrap: pretty; font-size: 16px; line-height: 1.38; color: #2b261f; flex: 1; }
   .index { padding: 13px 0 8px 16px; background: transparent; }
   .index h4 { font: 700 12px/1 Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; border-bottom: 2px solid #16130f; padding-bottom: 6px; margin-bottom: 4px; }
   .index ol { list-style: none; }
