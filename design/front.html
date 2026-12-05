@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>THE WORLD TODAY — Friday, December 4, 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; overflow: hidden; }
+  body { background: #f4efe4; color: #16130f; font-family: Georgia, 'Times New Roman', serif; padding: 22px 30px 0; }
+  .ears { display: flex; justify-content: space-between; align-items: center; font: 700 12px/1 Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5b5246; }
+  .mast { text-align: center; font: 900 82px/0.95 'Times New Roman', Georgia, serif; letter-spacing: .02em; margin: 6px 0 8px; }
+  .dateline { display: flex; justify-content: space-between; border-top: 3px solid #16130f; border-bottom: 1px solid #16130f; padding: 6px 2px 5px; font: 700 13px/1 Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+  .dateline .red { color: #b3261e; }
+
+  .lead { display: grid; grid-template-columns: 1fr 268px; gap: 24px; padding: 16px 0 16px; border-bottom: 3px double #16130f; }
+  .kick { font: 700 12px/1 Arial, sans-serif; letter-spacing: .16em; color: #b3261e; text-transform: uppercase; display: flex; align-items: center; gap: 7px; }
+  .kick .no { display: inline-block; min-width: 18px; height: 18px; line-height: 18px; text-align: center; background: #16130f; color: #f4efe4; font-size: 11px; letter-spacing: 0; }
+  .lead h2 { text-wrap: balance; font: 900 54px/1.02 'Times New Roman', Georgia, serif; margin: 10px 0 12px; letter-spacing: -.01em; }
+  .lead .sum { font-size: 20px; line-height: 1.38; color: #2b261f; }
+  .lead .src { margin-top: 10px; }
+  .src { font: italic 12px/1.2 Georgia, serif; color: #6d6356; }
+  .nums { display: flex; flex-direction: column; gap: 8px; border-left: 1px solid #16130f; padding-left: 20px; }
+  .num { border-bottom: 1px solid #cfc5b3; padding-bottom: 6px; }
+  .num:last-child { border-bottom: 0; }
+  .num .v { font: 900 58px/1 'Arial Black', Arial, sans-serif; color: #b3261e; letter-spacing: -.02em; }
+  .num:nth-child(2) .v, .num:nth-child(3) .v { color: #16130f; }
+  .num .l { font: 700 12px/1.25 Arial, sans-serif; text-transform: uppercase; letter-spacing: .08em; color: #4a4238; margin-top: 3px; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; height: 500px; }
+  .cell { padding: 13px 16px 10px; border-right: 1px solid #16130f; border-bottom: 1px solid #16130f; display: flex; flex-direction: column; }
+  .cell:nth-child(3n) { border-right: 0; }
+  .cell:nth-child(n+4) { border-bottom: 0; }
+  .cell:nth-child(3n+1) { padding-left: 0; }
+  .cell h3 { text-wrap: balance; font: 700 26px/1.08 'Times New Roman', Georgia, serif; margin: 8px 0 7px; }
+  .cell p { font-size: 16px; line-height: 1.38; color: #2b261f; flex: 1; }
+  .index { padding: 13px 0 8px 16px; background: transparent; }
+  .index h4 { font: 700 12px/1 Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; border-bottom: 2px solid #16130f; padding-bottom: 6px; margin-bottom: 4px; }
+  .index ol { list-style: none; }
+  .index li { font: 14.5px/1.2 Georgia, serif; padding: 8px 0; border-bottom: 1px dotted #9d927f; display: flex; gap: 7px; align-items: baseline; }
+  .index li:last-child { border-bottom: 0; }
+  .index .n { font: 700 11px/1 Arial, sans-serif; color: #b3261e; min-width: 10px; }
+  .index b { font: 700 11.5px/1 Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; }
+
+  footer { position: absolute; left: 30px; right: 30px; bottom: 0; height: 34px; border-top: 3px solid #16130f; display: flex; justify-content: space-between; align-items: center; font: 700 11px/1 Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #5b5246; }
+</style></head>
+<body>
+  <div class="ears"><span>World Edition</span><span>Six stories that shaped the day</span><span>One image · One day</span></div>
+  <div class="mast">THE WORLD TODAY</div>
+  <div class="dateline"><span>Friday, December 4, 2026</span><span class="red">Today's world news</span><span>Front page</span></div>
+
+  <section class="lead">
+    <div>
+      <div class="kick"><span class="no">1</span>ASIA · Top story</div>
+      <h2>Papua unrest leaves at least 62 dead</h2>
+      <p class="sum">Riots spread across Indonesia's Papua region after the independence anniversary. Police say 54 civilians, 13 police and two soldiers were killed.</p>
+      <div class="src">Source: Al Jazeera, with AP and Reuters</div>
+    </div>
+    <div class="nums"><div class="num"><div class="v">62</div><div class="l">people killed, police say</div></div><div class="num"><div class="v">11,000+</div><div class="l">people evacuated</div></div><div class="num"><div class="v">1,900</div><div class="l">police sent in from outside Papua</div></div></div>
+  </section>
+
+  <section class="grid">
+    <article class="cell">
+      <div class="kick"><span class="no">2</span>GULF</div>
+      <h3>Iran says 3 tankers hit mines in Hormuz</h3>
+      <p>Revolutionary Guard says three tankers struck mines since Thursday night and two others turned back. Not independently verified.</p>
+      <div class="src">AP</div>
+    </article><article class="cell">
+      <div class="kick"><span class="no">3</span>UNITED STATES</div>
+      <h3>Bolton gets six months in prison</h3>
+      <p>Trump's former security adviser was sentenced for keeping classified information for a book. Prosecutors had sought five years.</p>
+      <div class="src">CBS News</div>
+    </article><article class="cell">
+      <div class="kick"><span class="no">4</span>RUSSIA</div>
+      <h3>Blast kills 5 at Russian nuclear arms centre</h3>
+      <p>Explosion and fire hit the Sarov research institute, about 217 miles east of Moscow. Officials say no radiation leaked.</p>
+      <div class="src">AP via The Boston Globe</div>
+    </article><article class="cell">
+      <div class="kick"><span class="no">5</span>HEALTH</div>
+      <h3>WHO agency: cannabis smoke may cause cancer</h3>
+      <p>IARC classed cannabis smoking as Group 2A, &quot;probably carcinogenic to humans&quot;, in The Lancet Oncology.</p>
+      <div class="src">IARC</div>
+    </article><article class="cell">
+      <div class="kick"><span class="no">6</span>EUROPE</div>
+      <h3>Kristersson unveils new Swedish cabinet</h3>
+      <p>Four-party centre-right government relies on the Sweden Democrats. Christian Democrat leader Ebba Busch becomes foreign minister.</p>
+      <div class="src">Ritzau via The Copenhagen Post</div>
+    </article>
+    <aside class="index"><h4>Index · Friday, December 4, 2026</h4><ol><li><span class="n">1</span><b>Papua</b>62 dead as riots spread</li><li><span class="n">2</span><b>Hormuz</b>Iran claims 3 tankers mined</li><li><span class="n">3</span><b>US</b>Bolton jailed for six months</li><li><span class="n">4</span><b>Russia</b>5 dead in Sarov lab blast</li><li><span class="n">5</span><b>Health</b>Cannabis smoke now Group 2A</li><li><span class="n">6</span><b>Sweden</b>Busch made foreign minister</li></ol></aside>
+  </section>
+
+  <footer><span>THE WORLD TODAY · Friday, December 4, 2026</span><span>Figures as reported by the named sources</span></footer>
+</body></html>

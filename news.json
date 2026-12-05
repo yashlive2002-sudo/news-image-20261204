@@ -1,0 +1,60 @@
+{
+  "masthead": "THE WORLD TODAY",
+  "date": "2026-12-04",
+  "dateline": "Friday, December 4, 2026",
+  "top": {
+    "section": "ASIA",
+    "headline": "Papua unrest leaves at least 62 dead",
+    "summary": "Riots spread across Indonesia's Papua region after the independence anniversary. Police say 54 civilians, 13 police and two soldiers were killed.",
+    "numbers": [
+      { "value": "62", "label": "people killed, police say" },
+      { "value": "11,000+", "label": "people evacuated" },
+      { "value": "1,900", "label": "police sent in from outside Papua" }
+    ],
+    "index": "Papua: 62 dead as riots spread",
+    "source": "Al Jazeera, with AP and Reuters",
+    "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+  },
+  "stories": [
+    {
+      "section": "GULF",
+      "headline": "Iran says 3 tankers hit mines in Hormuz",
+      "body": "Revolutionary Guard says three tankers struck mines since Thursday night and two others turned back. Not independently verified.",
+      "index": "Hormuz: Iran claims 3 tankers mined",
+      "source": "AP",
+      "url": "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+    },
+    {
+      "section": "UNITED STATES",
+      "headline": "Bolton gets six months in prison",
+      "body": "Trump's former security adviser was sentenced for keeping classified information for a book. Prosecutors had sought five years.",
+      "index": "US: Bolton jailed for six months",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    },
+    {
+      "section": "RUSSIA",
+      "headline": "Blast kills 5 at Russian nuclear arms centre",
+      "body": "Explosion and fire hit the Sarov research institute, about 217 miles east of Moscow. Officials say no radiation leaked.",
+      "index": "Russia: 5 dead in Sarov lab blast",
+      "source": "AP via The Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/04/business/blast-russias-main-nuclear-arms-research-center-kills-5-officials-say-no-radiation-leaked/"
+    },
+    {
+      "section": "HEALTH",
+      "headline": "WHO agency: cannabis smoke may cause cancer",
+      "body": "IARC classed cannabis smoking as Group 2A, \"probably carcinogenic to humans\", in The Lancet Oncology.",
+      "index": "Health: Cannabis smoke now Group 2A",
+      "source": "IARC",
+      "url": "https://www.iarc.who.int/news-events/iarc-monographs-evaluation-of-cannabis-smoking"
+    },
+    {
+      "section": "EUROPE",
+      "headline": "Kristersson unveils new Swedish cabinet",
+      "body": "Four-party centre-right government relies on the Sweden Democrats. Christian Democrat leader Ebba Busch becomes foreign minister.",
+      "index": "Sweden: Busch made foreign minister",
+      "source": "Ritzau via The Copenhagen Post",
+      "url": "https://cphpost.dk/2026-12-04/global/sweden-appoints-new-foreign-minister-and-danish-born-culture-minister/"
+    }
+  ]
+}
